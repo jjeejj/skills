@@ -17,3 +17,9 @@ Thumbs.db
 # Temporary files & logs
 tmp/
 *.log
+
+# Python
+__pycache__/
+*.pyc
+
+ssim.sh
